@@ -1,0 +1,3 @@
+https://virtuslab.com/blog/spark-sql-hood-part-i/
+
+to do...
